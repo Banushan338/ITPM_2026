@@ -1,0 +1,33 @@
+IT23297272 - Thanglish to Tamil Transliteration Test Suite
+=========================================================
+
+Git Repository Link:
+[Please add your GitHub repository link here after creating the repository]
+
+Example format:
+https://github.com/yourusername/IT23297272-thanglish-tamil-tests
+
+Instructions to create Git repository:
+--------------------------------------
+
+1. Create a GitHub account (if you don't have one): https://github.com/signup
+
+2. Create a new repository:
+   - Go to: https://github.com/new
+   - Repository name: IT23297272-thanglish-tamil-tests
+   - Make it PUBLIC (required for assignment marking)
+   - Do NOT initialize with README (we already have one)
+
+3. Initialize git and push (run in terminal):
+   
+   cd c:\Users\user\Desktop\ITPM\IT23297272
+   git init
+   git add .
+   git commit -m "Initial commit: Playwright test suite for Thanglish to Tamil transliteration"
+   git branch -M main
+   git remote add origin https://github.com/yourusername/IT23297272-thanglish-tamil-tests.git
+   git push -u origin main
+
+4. After pushing, copy your repository URL and paste it above.
+
+Note: Make sure your repository is PUBLIC so it can be accessed during marking.

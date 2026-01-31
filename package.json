@@ -1,0 +1,19 @@
+{
+  "name": "it23297272-thanglish-tamil-tests",
+  "version": "1.0.0",
+  "description": "Playwright automation tests for Thanglish to Tamil transliteration system",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:pos": "npx playwright test tests/pos.spec.js",
+    "test:neg": "npx playwright test tests/neg.spec.js",
+    "test:ui": "npx playwright test tests/ui.spec.js"
+  },
+  "keywords": ["playwright", "testing", "tamil", "transliteration"],
+  "author": "IT23297272",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
